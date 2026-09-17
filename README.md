@@ -9,19 +9,6 @@ AI-powered nutrition tracking app built for India — scan any food, get instant
 
 https://github.com/user-attachments/assets/056b5461-a882-4028-8e99-f3bab82895fe
 
-## 📱 Screenshots
-
-<p align="center">
-  <img src="screenshots/screenshot_2.jpeg" width="30%" />
-  <img src="screenshots/screenshot_3.jpeg" width="30%" />
-  <img src="screenshots/screenshot_5.jpeg" width="30%" />
-</p>
-<p align="center">
-  <img src="screenshots/screenshot_6.jpeg" width="30%" />
-  <img src="screenshots/screenshot_7.jpeg" width="30%" />
-  <img src="screenshots/screenshot_8.jpeg" width="30%" />
-</p>
-
 ## The problem
 
 Most people don't actually know what they're eating — whether that's a packaged product picked up while shopping or a home-cooked meal on their plate. That gap leads to worse choices: buying the wrong packaged product when a better one was sitting next to it, or eating something without realizing what it's doing to a specific health goal. The apps that already solve this exist, but they're priced high enough that the people who'd benefit most from casual, daily use often don't bother subscribing.
